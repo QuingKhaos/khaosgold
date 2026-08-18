@@ -1,10 +1,12 @@
 mod_info:
   title: |
-    ###TITLE###
+    Noble Metals Revamped
   summary: |
-    ###DESC###
+    Adds silver, gold, platinum, palladium, and more to the base game. Reworks processing units.
   description_file: README.md
   attach_source_link: true
   license: default_gnugplv3
-  category: internal
-  tags: []
+  category: content
+  tags:
+    - manufacturing
+    - mining

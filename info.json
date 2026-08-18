@@ -1,16 +1,19 @@
 {
-  "name": "###NAME###",
-  "title": "###TITLE###",
-  "description": "###DESC###",
+  "name": "khaosgold",
+  "title": "Noble Metals Revamped",
+  "description": "Adds silver, gold, platinum, palladium, and more to the base game. Reworks processing units.",
   "author": "QuingKhaos",
   "homepage": "https://discord.gg/SYmkaDjFCt",
-  "version": "1.0.0",
-  "factorio_version": "2.0",
+  "version": "0.1.0",
+  "factorio_version": "2.1",
   "dependencies": [
-    "base >= 2.0.77",
+    "base >= 2.1.14",
+    "! space-age",
 
-    "khaosbash >= 1.2.0",
-    "khaoslib >= 1.19.0"
+    "khaoslib >= 2.2.0",
+
+    "! bzgold",
+    "! bzgold2"
   ],
   "package": {
     "ignore": [
